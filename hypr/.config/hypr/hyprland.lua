@@ -143,7 +143,7 @@ end)
 
 local mainMod = "SUPER"
 local term    = "kitty"
-local files   = "yazi"
+local files   = "nnn"
 local browser = 'xdg-open "https://"'
 
 -- Application launchers

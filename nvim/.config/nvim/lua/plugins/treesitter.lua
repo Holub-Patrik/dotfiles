@@ -1,6 +1,6 @@
 local M = {
-	"neovim-treesitter/nvim-treesitter",
-	dependencies = { 'neovim-treesitter/treesitter-parser-registry' },
+	"nvim-treesitter/nvim-treesitter",
+	-- dependencies = { 'neovim-treesitter/treesitter-parser-registry' },
 	lazy = false,
 	branch = "main",
 	build = ":TSUpdate",

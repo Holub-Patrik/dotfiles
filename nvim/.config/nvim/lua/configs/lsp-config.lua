@@ -7,6 +7,7 @@ local ensured_servers = {
 	-- "basedpyright",
 	"ty",
 	"gopls",
+	"rumdl"
 }
 
 require("mason-lspconfig").setup({

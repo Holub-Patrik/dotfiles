@@ -10,9 +10,9 @@ sudo pacman -S base-devel git \
 	sbctl vivaldi ncspot \
 	7zip fzf eza micro bat ncdu \
 	nwg-displays \
-	libqalculate \
 	unzip man man-db \
 	xorg-xrdb \
+	nnn \
 
 git config --global user.email "23bulohp@gmail.com"
 git config --global user.name "Holub Patrik"
@@ -41,3 +41,14 @@ EOF
 
 # termchoose
 kitten desktop-ui enable-portal
+
+rustup install nightly
+rustup install stable
+rustup default stable
+
+# markdown editing
+paru -S leaf-markdown-viewer
+pacman -S rumdl
+
+# ghgrab feels good to have anytime
+paru -S ghgrab
