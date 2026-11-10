@@ -1,3 +1,9 @@
+[audio]
+enable_notification_sounds = false
+enable_power_sounds = false
+enable_screenshot_sounds = false
+sound_volume = 0.20999999530613422
+
 [bar.default]
 background_opacity = 0.0
 center = []
@@ -9,6 +15,14 @@ radius = 4
 shadow = false
 start = [ "clock", "workspaces" ]
 thickness = 25
+
+[calendar]
+enabled = true
+
+    [calendar.account.personal_google]
+    color = "primary"
+    name = "Personal"
+    type = "google"
 
 [desktop_widgets]
 schema_version = 2
@@ -49,7 +63,7 @@ fingerprint = false
 [lockscreen_widgets]
 enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box" ]
+widget_order = [ "lockscreen-login-box@eDP-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -66,7 +80,34 @@ widget_order = [ "lockscreen-login-box" ]
     type = "login_box"
 
         [lockscreen_widgets.widget.lockscreen-login-box.settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = false
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = false
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 1280.0
+    cy = 800.0
+    output = "eDP-1"
+    placement_height = 1600.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -82,12 +123,18 @@ widget_order = [ "lockscreen-login-box" ]
         show_weather = false
 
 [shell]
+button_borders = false
+card_borders = false
 font_family = "Iosevka Custom"
+input_borders = false
+popup_borders = false
 telemetry_enabled = true
 
     [shell.launcher]
-    categories = false
+    categories = true
+    category_icons_only = true
     compact = true
+    layout = "simple"
 
     [shell.screenshot]
     directory = "~/Pictures/Screenshots"
@@ -98,6 +145,7 @@ telemetry_enabled = true
 [theme]
 builtin = "Kanagawa"
 mode = "dark"
+pure_black_dark = true
 source = "wallpaper"
 
     [theme.templates]

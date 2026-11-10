@@ -4,8 +4,8 @@ local term = require("configs.fterm")
 -- vim.keymap.set("n", "<leader>cc", "<cmd>update<cr><cmd>VimtexCompile<cr>", { desc = "Compile tex file" })
 
 vim.keymap.set("n", ";", ":", {})
-vim.keymap.set("n", "<leader><leader>x", "i<esc>", { desc = "Place an x mark" })
-vim.keymap.set("n", "<leader><leader>c", "i󰄬<esc>", { desc = "Place a check mark" })
+vim.keymap.set("n", "<leader><leader>x", "a×<esc>", { desc = "Place × mark" })
+vim.keymap.set("n", "<leader><leader>c", "a✔<esc>", { desc = "Place ✔ mark" })
 vim.keymap.set("t", "<esc>", "<C-\\><C-n>")
 
 -- if I ever add other things to open
