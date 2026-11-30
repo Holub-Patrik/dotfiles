@@ -166,5 +166,7 @@ source ~/powerlevel10k/powerlevel10k.zsh-theme
 # Added by Antigravity CLI installer
 export PATH="/home/holubpat/.local/bin:$PATH"
 
+source /home/holubpat/.local/share/leaf/completions/_leaf
+
 # This needs to stay at the end
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
